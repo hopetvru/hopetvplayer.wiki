@@ -8,3 +8,4 @@ pleer
 http://playercdn.cdnvideo.ru/aloha/players/tvhope_player_1.html
 
 Код плеера 
+http://playercdn.cdnvideo.ru/aloha/players/iframe_tvhope_player_1.html
