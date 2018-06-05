@@ -1,4 +1,10 @@
 Вещание телеканала "НАДЕЖДА"
 
 
-HLS http://live.tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+HLS  можно вставлять напрямую в VLC плеер или же в программу для стрима 
+http://live.tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+
+pleer
+http://playercdn.cdnvideo.ru/aloha/players/tvhope_player_1.html
+
+Код плеера 
